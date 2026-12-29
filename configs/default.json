@@ -1,0 +1,13 @@
+{
+  "theme": "rain",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 17.5,
+  "quality": "high",
+  "crf": 18,
+  "encoder_preset": "medium",
+  "seed": 42,
+  "output_dir": "output",
+  "particle_density": 1.0
+}

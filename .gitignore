@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+output/*
+!output/.gitkeep
+*.mp4
+*.mov
+frames/
+.coverage
+htmlcov/
+.DS_Store

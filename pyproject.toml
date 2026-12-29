@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "procedural-visual-engine"
+version = "1.0.0"
+description = "A modular Python framework for generating high-quality procedural animations and cinematic videos using Pillow, NumPy and FFmpeg."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10.0", "numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = ["engine", "themes", "themes.financial", "themes.nature",
+            "themes.space", "themes.abstract", "themes.relaxing"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
